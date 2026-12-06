@@ -1,12 +1,12 @@
 cask "ai-hub" do
-  version "0.5.1"
+  version "0.5.2"
 
   on_arm do
-    sha256 "9c4f4098b53746799f3867e7abbb6c9ec328540c8650b842a68467abc8127e78"
+    sha256 "64cc8e7188f3651e9e9b5f3a107d25b068fca7ac6be2264e2cab83edb4541990"
     url "https://github.com/meta-thinking/homebrew-tap/releases/download/desktop-v#{version}/AI-Hub_#{version}_aarch64.app.tar.gz"
   end
   on_intel do
-    sha256 "4c24235940c1b6231552f9876a6409bcc18d6b11f290c0240e83f24887e07e8b"
+    sha256 "31defdc83fc4eb55400de42f8a17ba739cdeda3dc9a074b12cd01c7e6c54e84a"
     url "https://github.com/meta-thinking/homebrew-tap/releases/download/desktop-v#{version}/AI-Hub_#{version}_x64.app.tar.gz"
   end
 
