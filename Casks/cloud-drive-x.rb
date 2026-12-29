@@ -1,9 +1,9 @@
 cask "cloud-drive-x" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "3c7bda85612a4f9bde5db7870c7eb1ac720b57a59f84b2b3d3f59aebb444f398",
-         intel: "7e8faf9167b8d5ec7e4d71668ebb96e35ee4535d15a43bc02ee3851fc004e76b"
+  version "0.1.1"
+  sha256 arm:   "ccb1cb8cb2b92034b0926445c2b2321e50ebd26786791a41c3b243659d3369c8",
+         intel: "45cc3a2dcd23364ae59bcc8d168c1a0ca9fd727b3eeaaa99cb7522b4159357ba"
 
   url "https://github.com/heshamh96/Cloud-Drive-X/releases/download/v#{version}/Cloud-Drive-X-#{version}-mac-#{arch}.zip"
   name "Cloud-Drive-X"
@@ -15,4 +15,12 @@ cask "cloud-drive-x" do
   app "Cloud-Drive-X.app"
 
   uninstall quit: "net.meta-thinking.cloud-drive-x"
+
+  zap trash: [
+    "~/.cache/cdx",
+    "~/.config/cdx",
+    "~/Library/Caches/net.meta-thinking.cloud-drive-x",
+    "~/Library/Preferences/net.meta-thinking.cloud-drive-x.plist",
+    "~/Library/WebKit/net.meta-thinking.cloud-drive-x",
+  ]
 end

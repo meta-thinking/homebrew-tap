@@ -1,27 +1,27 @@
 class Cdx < Formula
   desc "Google Drive and OneDrive as folders, from the terminal"
   homepage "https://cdx.meta-thinking.net/"
-  version "0.1.0"
+  version "0.1.1"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.0/cdx-0.1.0-mac-arm64.zip"
-      sha256 "6312fb44c7cf2f925af173bb534942be9840cd5c2db5694809e13edc7623de10"
+      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.1/cdx-0.1.1-mac-arm64.zip"
+      sha256 "3d0f548539919e3727d45b8b16cd7f8280ad91e70abca3576d5a61b04476f41e"
     end
     on_intel do
-      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.0/cdx-0.1.0-mac-x64.zip"
-      sha256 "f9e353b731987e373958e35996886d16d95f3b2e85c8d3b5bebd2a9cf09d10b2"
+      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.1/cdx-0.1.1-mac-x64.zip"
+      sha256 "e96a0d3fbb586229dde30e3b3fb94dbcebb350e0ff43779b6ad3e68296d4d558"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.0/cdx-0.1.0-linux-arm64.tar.gz"
-      sha256 "2fa0475ed090b24c7129fb410ff7e084d574cedd7920b0a394debd0f0f12c838"
+      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.1/cdx-0.1.1-linux-arm64.tar.gz"
+      sha256 "76511c3b612a5bb7de03e49661e6e91da9b84592bf4e254a43d6914acd6fd5ec"
     end
     on_intel do
-      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.0/cdx-0.1.0-linux-amd64.tar.gz"
-      sha256 "c2babd3ba9106f890cc4d8ae802468ed0d7b06bfe42d313558f93a6ed9d27349"
+      url "https://github.com/heshamh96/cdx-cli/releases/download/v0.1.1/cdx-0.1.1-linux-amd64.tar.gz"
+      sha256 "f34bece9e39322f3005d15d0bb40d1f8f78c44cc6f6cd90f9dd30bccd1f227e5"
     end
   end
 
