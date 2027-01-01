@@ -1,9 +1,9 @@
 cask "cloud-drive-x" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.5"
-  sha256 arm:   "0f1a192999e74626846d741e77934fa4693973c44e2a473a3710b93a58b23d3f",
-         intel: "8e9258e34a2883ae69cdbc18422b3b919e03ac0e74d5db0474f6f3e87e31914d"
+  version "0.1.6"
+  sha256 arm:   "8eacce563f39facd187e3da78aa5532a95360e75dc0efb195075d5d92116effe",
+         intel: "c6ccf338c3ed9256ae653dd0b2d3b954af79a86d1d58400789b62399fa734852"
 
   url "https://github.com/heshamh96/Cloud-Drive-X/releases/download/v#{version}/Cloud-Drive-X-#{version}-mac-#{arch}.zip"
   name "Cloud-Drive-X"
